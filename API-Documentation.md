@@ -36,17 +36,17 @@
     "Projects": [
         {
         "id": 1
-        "project_name": "Turtle Real Estate"
-        "previewImage": "Image.url"
-        "created_by": "Turtle the Cat"
-        "description": "My name is turtle and I am a real estate agent..."
-        "category": "Business"
-        "money_goal": 2000
-        "location": "Colorado"
-        "money_pledged": 394
-        "percent_of_goal": .197
-        "number_of_backers": 20
-        "time_left": 30
+        "project_name": "Turtle Real Estate",
+        "previewImage": "Image.url",
+        "created_by": "Turtle the Cat",
+        "description": "My name is turtle and I am a real estate agent...",
+        "category": "Business",
+        "money_goal": 2000,
+        "location": "Colorado",
+        "money_pledged": 394,
+        "percent_of_goal": .197,
+        "number_of_backers": 20,
+        "time_left": 30,
 
         }
     ]
@@ -162,13 +162,13 @@ Creates and returns a New Project
     "project_name": "Cloud Space",
     "description": "Cloud Space is a new piece of technology that allows you to live on top of clouds in the sky without falling",
     "category_id":2,
-    "money_goal":100_000,
+    "money_goal":100000,
     "location":"California",
     "story":"Land space is fleeting as our population continues to grow, we found a solution for you",
     "project_image":"image.url",
     "end_date_at":"12/15/2023",
     "reward_name":"Cloud Real Estate",
-    "reward_amount":5_000,
+    "reward_amount":5000,
     "reward_description":"Your own cloud.",
 }
 ```
@@ -186,14 +186,14 @@ Creates and returns a New Project
         "project_name": "Cloud Space",
         "description": "Cloud Space is a new piece of technology that allows you to live on top of clouds in the sky without falling",
         "category_id":2,
-        "money_goal":100_000,
+        "money_goal":100000,
         "location":"California",
         "story":"Land space is fleeting as our population continues to grow, we found a solution for you",
         "project_image":"image.url",
         "end_date_at":"12/15/2023",
         "created_at":"Today's Date",
         "reward_name":"Cloud Real Estate",
-        "reward_amount":5_000,
+        "reward_amount":5000,
         "reward_description":"Your own cloud.",
         }
     }
@@ -240,14 +240,14 @@ Updates and Returns an existing Project
             "project_name": "Cloud Space",
             "description": "Cloud Space is a new piece of technology that allows you to live on top of clouds in the sky without falling",
             "category_id":2,
-            "money_goal":100_000,
+            "money_goal":100000,
             "location":"California",
             "story":"Land space is fleeting as our population continues to grow, we found a solution for you",
             "project_image":"image.url",
             "end_date_at":"12/15/2023",
             "created_at":"Today's Date",
             "reward_name":"Cloud Real Estate",
-            "reward_amount":5_000,
+            "reward_amount":5000,
             "reward_description":"Your own cloud.",
         }
     }
