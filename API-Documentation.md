@@ -157,21 +157,21 @@ Creates and returns a New Project
     * Content-Type: application/json
 
 * Body:
-```json
-{
-    "project_name": "Cloud Space",
-    "description": "Cloud Space is a new piece of technology that allows you to live on top of clouds in the sky without falling",
-    "category_id":2,
-    "money_goal":100000,
-    "location":"California",
-    "story":"Land space is fleeting as our population continues to grow, we found a solution for you",
-    "project_image":"image.url",
-    "end_date_at":"12/15/2023",
-    "reward_name":"Cloud Real Estate",
-    "reward_amount":5000,
-    "reward_description":"Your own cloud.",
-}
-```
+    ```json
+    {
+        "project_name": "Cloud Space",
+        "description": "Cloud Space is a new piece of technology that allows you to live on top of clouds in the sky without falling",
+        "category_id":2,
+        "money_goal":100000,
+        "location":"California",
+        "story":"Land space is fleeting as our population continues to grow, we found a solution for you",
+        "project_image":"image.url",
+        "end_date_at":"12/15/2023",
+        "reward_name":"Cloud Real Estate",
+        "reward_amount":5000,
+        "reward_description":"Your own cloud.",
+    }
+    ```
 
 * Successful Response:
     * Status Code: 200
