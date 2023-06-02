@@ -38,7 +38,7 @@
         "id": 1
         "project_name": "Turtle Real Estate"
         "previewImage": "Image.url"
-        "created_by": "Turtle The Cat"
+        "created_by": "Turtle the Cat"
         "description": "My name is turtle and I am a real estate agent..."
         "category": "Business"
         "money_goal": 2000
@@ -47,6 +47,7 @@
         "percent_of_goal": .197
         "number_of_backers": 20
         "time_left": 30
+
         }
     ]
 }
@@ -80,7 +81,6 @@
             "id":
             "project_name":
             "previewImage":
-            "created_by":
             "description":
             "category":
             "money_goal":
@@ -95,6 +95,7 @@
 ```
 
 ## Get Projects Details from ID
+Returns a Project based on Project ID
 * Method: GET
 * URL: /api/projects/<int:project_id>
 * Body: none
@@ -108,7 +109,6 @@
     "category":
     "location":
     "money_goal":
-    "created_by":
     "story":
     "money_pledged":
     "percent_of_goal":
@@ -136,10 +136,21 @@
 }
 ```
 
+* Error Response: Could Not Find a Project with that ID
+    * Status Code: 404
+    * Headers:
+        * Content-Type: application/json
+    * Body:
+    ```json
+    {
+        "message": "Project could not be found"
+    }
+    ```
 
 
 
 ## POST a New Project
+Creates and returns a New Project
 * Method: Post
 * URL: /api/projects
 * Headers:
@@ -169,7 +180,8 @@
     * Body:
     ```json
     {
-        "Project": {
+        "Project":
+        {
         "id": 2,
         "project_name": "Cloud Space",
         "description": "Cloud Space is a new piece of technology that allows you to live on top of clouds in the sky without falling",
@@ -213,6 +225,34 @@
 
 
 ## PUT / PATCH a project
+Updates and Returns an existing Project
+* Project must belong to the current user
+* Request
+    * Method PUT/PATCH
+    * URL: /api/projects/:projectId
+    * Headers:
+        * Content-Type: application/json
+    * Body:
+    ```json
+    {
+        "Project":{
+            "id": 2,
+            "project_name": "Cloud Space",
+            "description": "Cloud Space is a new piece of technology that allows you to live on top of clouds in the sky without falling",
+            "category_id":2,
+            "money_goal":100_000,
+            "location":"California",
+            "story":"Land space is fleeting as our population continues to grow, we found a solution for you",
+            "project_image":"image.url",
+            "end_date_at":"12/15/2023",
+            "created_at":"Today's Date",
+            "reward_name":"Cloud Real Estate",
+            "reward_amount":5_000,
+            "reward_description":"Your own cloud.",
+        }
+    }
+    ```
+
 ## DELETE a Project
 #
 ## GET All Comments
