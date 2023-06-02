@@ -2,10 +2,10 @@
 * Logged in users can CREATE a project
 * Owners can update and delete their projects
 * All users can view projects BUT can not do the following AND will be redirected to login / sign up :
-*  - Like
-*  - Save
-*  - Back
-*  - Comment
+  - Like
+  - Save
+  - Back
+  - Comment
 
 # Models needed
 * Users
