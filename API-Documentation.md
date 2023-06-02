@@ -2,10 +2,10 @@
 * Logged in users can CREATE a project
 * Owners can update and delete their projects
 * All users can view projects BUT can not do the following AND will be redirected to login / sign up :
-*  - Like
-*  - Save
-*  - Back
-*  - Comment
+  - Like
+  - Save
+  - Back
+  - Comment
 
 # Models needed
 * Users
@@ -253,13 +253,70 @@ Updates and Returns an existing Project
     }
     ```
 
+* Error Response: Body Validation Error
+    * Status Code: 400
+    * Headers:
+        * Content-Type: application.json
+    * Body:
+    ```json
+    {
+        "message": "Bad Request",
+        "errors": {
+            "project_name": "Project_Name is Required",
+            "description": "Description is Required",
+            "category_id": "Category is Required",
+            "money_goal": "Money Goal is Required or Money Goal is not Valid",
+            "location": "Location is Required",
+            "story": "Story is Required or invalid",
+            "project_image": "Project Image is Required or Invalid",
+            "end_date_at": "End Date is Required or Invalid(Can not be before today)",
+            "reward_name": "Reward Name is invalid",
+            "reward_amount": "Reward amount is invalid",
+            "reward_description": "Reward Description is invalid",
+        }
+    }
+
 ## DELETE a Project
-#
+Could only DELETE a projects that are LIVE
+* Current User Must OWN that current project
+* Request:
+    * Method: DELETE
+    * URL: /api/project/:projectId
+    * Body: None
+* Successful Response:
+    * Status Code: 200
+    * Headers:
+        ```json
+        {
+            "message": "Successfully deleted"
+        }
+        ```
+* Error Response: Could not find a project with that id
+    * Status Code: 404
+    * Headers:
+        * Content-Type: application/json
+    * Body:
+    ```json
+    {
+        "message": "Project could not be found"
+    }
+    ```
+* Error Response: Can not delete a project that you do not own
+    * Status Code: 404
+    * Headers:
+        * Content-Type: application/json
+    * Body:
+    ```json
+    {
+        "message": "User does not have access to delete this site."
+    }
+    ```
+
 ## GET All Comments
 ## GET User Comments
 ## POST New Comment
-## PUT / PATCH a comment
-## DELETE a comment
+## PUT / PATCH a Comment
+## DELETE a Comment
 #
 
 # Templates needed
