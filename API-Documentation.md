@@ -26,32 +26,32 @@
 
 * Status Code: 200
 
-#### Headers:
-* Content-Type: application/json
+* Headers:
+    * Content-Type: application/json
 
-#### Body:
+* Body:
+    ```json
+    {
+        "Projects": [
+            {
+            "id": 1
+            "project_name": "Turtle Real Estate",
+            "previewImage": "Image.url",
+            "created_by": "Turtle the Cat",
+            "description": "My name is turtle and I am a real estate agent...",
+            "category": "Business",
+            "money_goal": 2000,
+            "location": "Colorado",
+            "money_pledged": 394,
+            "percent_of_goal": .197,
+            "number_of_backers": 20,
+            "time_left": 30,
 
-```json
-{
-    "Projects": [
-        {
-        "id": 1
-        "project_name": "Turtle Real Estate",
-        "previewImage": "Image.url",
-        "created_by": "Turtle the Cat",
-        "description": "My name is turtle and I am a real estate agent...",
-        "category": "Business",
-        "money_goal": 2000,
-        "location": "Colorado",
-        "money_pledged": 394,
-        "percent_of_goal": .197,
-        "number_of_backers": 20,
-        "time_left": 30,
+            }
+        ]
+    }
+    ```
 
-        }
-    ]
-}
-```
 ### Notes on some of the Keys:
 * "money_pledged": add amount_donated in FUNDINGS table for project_id and return
 * "number_of_backers": query FUNDINGS table for number users associated with project_id
