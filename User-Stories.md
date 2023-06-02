@@ -42,7 +42,7 @@
 
 ### Create Projects
 
-* As a logged in user, I want to be able to post a new project associated with my user profile - which could be personal or represent my business.
+* As a logged in user, I want to be able to post a new project associated with my user profile - which could be personal or represent my business. I should see a Start a Project button in the navbar that leads to the new project form.
   * When I'm on the `/new-project` page:
     * I can fill out a form to submit a new project that includes project name, project description, project image(s), funding goal, and an optional reward.
       * That way I can create more of a social media presence and gain some funding from other users.
@@ -50,7 +50,7 @@
 ### Viewing Projects
 
 * As a logged in _or_ logged out user, I want to be able to discover new projects that need funding.
-  * When I'm on the (landing? discover? both?) **______** page:
+  * When I'm on the `/` page:
     * I can view projects grouped with the following filters:
       * Recommended
       * Popular
@@ -70,7 +70,7 @@
 
 ### Deleting Projects
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the Project from my 'Manage Projects' page that is accessible from the navbar upon login.
+* As a logged in user, I want to be able to delete my Projects by clicking a Delete button associated with the Project from my 'Manage Projects' page that is accessible from the navbar upon login.
   * When I'm on the `/projects/current` page:
     * I can click "Delete" to permanently delete a project I have posted with a modal that checks if I really want to delete it.
       * So that when I realize I want to abandon a project, I can easily remove it.
@@ -80,7 +80,7 @@
 ### Create Comment
 
 * As a logged in user, I want to be able to post new comments on a project IF I have backed the project.
-  * When I'm on the `/new-comment` page:
+  * When I'm on the `/project/:projectId` page:
     * I can write and submit a new comment if I have backed that project.
       * So that I can share my thoughts with other users and the owner of the project.
 
@@ -88,14 +88,14 @@
 
 * As a logged in _or_ logged out user, I want to be able to view a project's existing comments.
   * When I'm on the `/project/:projectId` page:
-    * I can view the five(?) most recent comments.
+    * I can view the 15 most recent comments, with the most recent at the top.
       * So that I can read the thoughts of other users.
 
 
 ### Updating Comments
 
 * As a logged in user, I want to be able to edit my own comments by clicking an Edit button associated with the comment in the comments section of the project page.
-  * When I'm on the `/project/:projectId` page (how did we do the url for reviews on Airbnb?):
+  * When I'm on the `/project/:projectId` page:
     * I can click "Edit" to make permanent changes to comments I have posted.
       * So that I can fix any errors I make in my comments.
 
@@ -108,26 +108,23 @@
 
 ## Project Backing and Rewards
 
-### Add funding to a project
-
-* As a logged in user, I want to be able to fund a project with a custom amount or by selecting the project's reward if I find it interesting.
-  * When I'm on the `/project/:projectId` page:
-    * I can select the project reward to fund the project or can enter a specific amount of funding that I feel is appropriate for the project.
-      * So that I can support projects that I am interested in.
-
-### Viewing Rewards/Funding on a Project I have not funded yet
+### Viewing Rewards/Funding on a Project
 
 * As a logged in _or_ logged out user, I want to be able to view a project's existing funding goal, funding progress, reward option, and a timeline of how long I have to back the project if I want to.
   * When I'm on the `/project/:projectId` page:
     * I can view the funding goal, how much funding the project has already received, the deadline to fund, and what the reward option will provide me if I fund via the reward.
+
+### Add Funding to a Project
+
+* As a logged in _or_ logged out user, I can back a project. If logged out, I will first be sent to the login page before being allowed to back the project.
     * I can click a Back this Project button that will lead to a form at `/project/:project_id/funding` with options to pledge with or without a reward.
       * So that I can support projects that I am interested in.
 
 
 ### Viewing Rewards/Funding on a Project I have funded
 
-* As a logged in user, I want to be able to see a list of the projects I have funded, from a Backed Projects button in the navbar.
-  * When I'm on the `/funding/current` page (not sure about this):
+* As a logged in user, I want to be able to see a list of the projects I have funded, from a Manage my Projects button in the navbar.
+  * When I'm on the `/projects/current` page:
     * I can see a list of projects I have funded, which can be clicked to see the information about that specific project
       * So that I can keep track of funding transactions I have made and track the projects I have funded.
 
@@ -136,13 +133,13 @@
 ### Use the search bar to make an inital site-wide search for projects
 
 * As a logged in _or_ logged out user, I want to be able to search the Kickstarter site for projects with keywords like a category or name
-  * When I'm on the (landing? discover? both?) **______** page:
-    * I can type my search term into the search bar in the nav bar, which will redirect to the get all projects url with query filters.
+  * When I'm on any page:
+    * I can type my search term into the search bar in the nav bar, which will lead me to a search results page at `/discover`.
       * So that I can navigate through the website to find projects that are particularly interesting to me.
 
 ### Use the discover button to search with prebuilt options
 
 * As a logged in _or_ logged out user, I want to be able to search the Kickstarter site for projects by category
-  * When I'm on the home(?) page:
-    * I can see a Discover button in the navbar that opens a dropdown menu with the list of project categories, will redirect to the get all projects url with query filters.
+  * When I'm on any page:
+    * I can see a Discover button in the navbar that opens a dropdown menu with the list of project categories, which will lead me to a search results page at `/discover`.
       * So that I can navigate through the website to find projects that are particularly interesting to me without needing to come up with the search query on my own.
