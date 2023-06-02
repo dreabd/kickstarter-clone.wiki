@@ -47,6 +47,7 @@
         "percent_of_goal": .197
         "number_of_backers": 20
         "time_left": 30
+        "project_image": "image.url"
         }
     ]
 }
@@ -58,7 +59,6 @@
 *  "time_left": end_date_at(PROJECTS) and current date difference in days
 * "created_by": firstName lastName from USERS table
 * "category": grab type from CATEGORY table
-* "previewImage": grab url from PROJECT_IMAGES
 
 
 ## Get All Projects created by Current User
@@ -116,7 +116,6 @@
     "percent_of_goal":
     "number_of_backers":
     "time_left":
-    "reward":
 }
 ```
 
