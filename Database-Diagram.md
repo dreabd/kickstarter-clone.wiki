@@ -1,1 +1,1 @@
-[KickStarter Schema.pdf](https://github.com/dreabd/kickstarter-clone/files/11643369/KickStarter.Schema.pdf)
+![KickStarter Schema](https://github.com/dreabd/kickstarter-clone/assets/106104291/16183e71-d0fd-45dc-ae78-9b12852eab11)
