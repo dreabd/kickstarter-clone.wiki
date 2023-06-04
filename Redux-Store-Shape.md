@@ -1,10 +1,18 @@
 ```js
-store = {
-  session: {
-     user:{}
+{
+  Project:{
+    allProjects:{},
+    singleProject:{
+      comments:[],
+      fundings:[],
+      user:{},
+    },
   },
-  users: {
+  Session:{
+    currentUser:{}
   },
-  projects: {
+  Category:{
+    allCategories:{},
   },
-};
+}
+
